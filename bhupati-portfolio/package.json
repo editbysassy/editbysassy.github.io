@@ -1,0 +1,23 @@
+{
+  "name": "bhupati-portfolio",
+  "version": "1.0.0",
+  "description": "A professional portfolio showcasing the work of Bhupati Sethi in video editing, poster making, and Figma design.",
+  "main": "src/index.html",
+  "scripts": {
+    "start": "live-server src",
+    "build": "echo 'Build process can be defined here.'"
+  },
+  "keywords": [
+    "portfolio",
+    "web development",
+    "video editing",
+    "poster making",
+    "Figma design"
+  ],
+  "author": "Bhupati Sethi",
+  "license": "MIT",
+  "dependencies": {},
+  "devDependencies": {
+    "live-server": "^1.2.1"
+  }
+}
